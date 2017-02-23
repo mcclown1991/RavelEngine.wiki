@@ -1,0 +1,3 @@
+1. Overhaul the current use of HGE and write a rendering engine from scratch up. This will probably be using DirectX as the main api then probably add openGL support.
+
+2. Vulkan? maybe if I decided to add 3D functionalities...
