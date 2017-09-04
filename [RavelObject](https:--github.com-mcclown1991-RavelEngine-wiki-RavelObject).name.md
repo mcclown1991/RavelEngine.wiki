@@ -6,3 +6,4 @@ The name of the object
 `//Creates a gameobject with name Ben`
 
 `Factory::pGOC& m_Ben = factory()->CreateGameObject("Ben");`
+    //display the name of gameobject
