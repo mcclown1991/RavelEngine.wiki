@@ -14,3 +14,10 @@ Base class for all entities in RavelEngine scenes.
 * GetComponent - Returns the component of Type type if the game object has one attached.
 * GetComponents - Returns a list of components of Type type if the game object has one attached.
 * GetComponentWithTag - Returns the component of Tag tag if the game object has one attached.
+
+## Inherited members
+### Variables
+* [name](https://github.com/mcclown1991/RavelEngine/wiki/RavelObject.name) - The name of the object.
+
+### Public Functions
+* [GetInstanceID](https://github.com/mcclown1991/RavelEngine/wiki/RavelObject.GetInstanceID) - Returns the instance id of the object.
