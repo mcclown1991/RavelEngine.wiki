@@ -1,0 +1,16 @@
+Inherits from : [RavelObject](https://github.com/mcclown1991/RavelEngine/wiki/RavelObject)
+
+# Description
+Base class for all entities in RavelEngine scenes.
+
+## Variables
+* IsActive - Is the GameObject active in the scene?
+* transform - The Transform attached to this GameObject.
+
+## Public Functions
+* SetActive - Activates/Deactivates the GameObject.
+* AddParent - Add this GameObject to be a child of another GameObject.
+* AddComponent - Adds a component class named className to the game object.
+* GetComponent - Returns the component of Type type if the game object has one attached.
+* GetComponents - Returns a list of components of Type type if the game object has one attached.
+* GetComponentWithTag - Returns the component of Tag tag if the game object has one attached.
