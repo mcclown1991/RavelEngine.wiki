@@ -4,8 +4,8 @@ Inherits from : [RavelObject](https://github.com/mcclown1991/RavelEngine/wiki/Ra
 Base class for all entities in RavelEngine scenes.
 
 ## Variables
-* IsActive - Is the GameObject active in the scene?
-* transform - The Transform attached to this GameObject.
+* [IsActive](https://github.com/mcclown1991/RavelEngine/wiki/GameObject.IsActive) - Is the GameObject active in the scene?
+* [transform](https://github.com/mcclown1991/RavelEngine/wiki/GameObject.transform) - The Transform attached to this GameObject.
 
 ## Public Functions
 * SetActive - Activates/Deactivates the GameObject.
