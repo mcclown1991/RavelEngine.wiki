@@ -1,0 +1,1 @@
+virtual std::size_t [RavelObject](https://github.com/mcclown1991/RavelEngine/wiki/RavelObject) GetInstanceID();
