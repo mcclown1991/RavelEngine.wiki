@@ -8,10 +8,10 @@ Base class for all entities in RavelEngine scenes.
 * [transform](https://github.com/mcclown1991/RavelEngine/wiki/GameObject.transform) - The Transform attached to this GameObject.
 
 ## Public Functions
-* SetActive - Activates/Deactivates the GameObject.
-* AddParent - Add this GameObject to be a child of another GameObject.
-* AddComponent - Adds a component class named className to the game object.
-* GetComponent - Returns the component of Type type if the game object has one attached.
+* [SetActive](https://github.com/mcclown1991/RavelEngine/wiki/GameObject.SetActive) - Activates/Deactivates the GameObject.
+* [AddParent](https://github.com/mcclown1991/RavelEngine/wiki/GameObject.AddParent) - Add this GameObject to be a child of another GameObject.
+* [AddComponent](https://github.com/mcclown1991/RavelEngine/wiki/GameObject.AddComponent) - Adds a component class named className to the game object.
+* [GetComponent](https://github.com/mcclown1991/RavelEngine/wiki/GameObject.GetComponent) - Returns the component of Type type if the game object has one attached.
 * GetComponents - Returns a list of components of Type type if the game object has one attached.
 * GetComponentWithTag - Returns the component of Tag tag if the game object has one attached.
 
